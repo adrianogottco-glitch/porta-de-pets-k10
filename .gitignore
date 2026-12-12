@@ -1,0 +1,10 @@
+.pio/
+.venv/
+__pycache__/
+banco_fotos/
+backup_k10/
+Porta-de-Pets-pareamento.txt
+*.apk
+*.idsig
+.env
+rede.json
